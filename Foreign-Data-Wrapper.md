@@ -1,0 +1,3 @@
+Ao decorrer dos anos, desenvolvedores viram uma grande dependência em integrar todos os dados SQL em seus próprios tipos de dados. Em 1998 uma versão não final do SQL standard foi lançado para suprir essa dependência, esta versão foi chamada de SQL/MED (Management of External Data) e proveu uma API entre SQL-server e outra entidade chamada _Foreign-Data Wrapper_.  
+
+Com o Foreign-Data Wrapper, o SQL-server consegue trocar, inserir, alterar e deletar informações e que é na realidade controlado por um server estrangeiro. A responsabilidade do Foreign-Data Wrapper é de permitir o SQL-server local tratar os dados gerenciado pelo server estrangeiro, já que o dado vem em forma tabelar. Consequentemente, o SQL-server local lida com _foreign tables_.
